@@ -13,6 +13,8 @@ A voice-enabled assistant that answers questions from a FAQ knowledge base using
 ## References
 https://openai.github.io/openai-agents-python/ref/voice/workflow/?utm_source=chatgpt.com#agents.voice.workflow.SingleAgentWorkflowCallbacks
 
+https://developers.llamaindex.ai/python/framework/module_guides/loading/simpledirectoryreader/#_top
+
 ## Installation
 
 ```bash
