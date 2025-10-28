@@ -10,6 +10,9 @@ A voice-enabled assistant that answers questions from a FAQ knowledge base using
 - Maintains conversation history across multiple turns.
 - Supports audio output for spoken responses.
 
+## References
+https://openai.github.io/openai-agents-python/ref/voice/workflow/?utm_source=chatgpt.com#agents.voice.workflow.SingleAgentWorkflowCallbacks
+
 ## Installation
 
 ```bash
